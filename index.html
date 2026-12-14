@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marah Store</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #faf9f6;
+            color: #252525;
+        }
+
+        header {
+            background: white;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        header h2 {
+            color: #9b6b50;
+            font-size: 27px;
+        }
+
+        header span {
+            color: #777;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+            background: #f0e6df;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            color: #666;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .hero button {
+            background: #9b6b50;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .products {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .products h2 {
+            margin-bottom: 35px;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 12px;
+            width: 250px;
+            box-shadow: 0 4px 15px #00000010;
+        }
+
+        .card .emoji {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            color: #9b6b50;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: #292421;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Marah Store</h2>
+        <span>Your Style, Your Choice</span>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to Marah Store</h1>
+        <p>Discover your favorite products and enjoy shopping!</p>
+        <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+            Shop Now
+        </button>
+    </section>
+
+    <section class="products" id="products">
+        <h2>Our Collections</h2>
+
+        <div class="cards">
+            <div class="card">
+                <div class="emoji">👗</div>
+                <h3>Fashion</h3>
+                <p>Explore the latest fashion trends.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">👜</div>
+                <h3>Accessories</h3>
+                <p>Find the perfect accessories.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">💄</div>
+                <h3>Beauty</h3>
+                <p>Discover your beauty essentials.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Marah Store. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
